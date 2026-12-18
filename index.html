@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Schoendenker Bee</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Minimal, peaceful HUD (shown while flying) -->
+    <div id="hud" class="hidden" aria-live="polite">
+      <div class="hud-left">
+        <div class="score-pill" title="Pollen &amp; Sunflowers">
+          <span class="score-label">✨</span>
+          <span id="score-value">0</span>
+        </div>
+      </div>
+      <div class="hud-right">
+        <button id="sound-btn" class="icon-btn" type="button" aria-label="Toggle Sound" title="Toggle Sound">
+          🔊
+        </button>
+      </div>
+    </div>
+
+    <!-- Starting Page -->
+    <div id="start-screen" class="overlay">
+      <div class="start-card">
+        <h1 class="game-title">Schoendenker Bee</h1>
+        <p class="game-subtitle">A peaceful, endless flight through the sunny sunflower meadow.</p>
+        <button id="start-btn" class="primary-btn" type="button">
+          Start
+        </button>
+        <div class="controls-hint">
+          <span><kbd>Space</kbd> / <kbd>↑</kbd> / <strong>Click &amp; Hold</strong> to float higher</span>
+          <span>Release or press <kbd>↓</kbd> to drift gently down</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
